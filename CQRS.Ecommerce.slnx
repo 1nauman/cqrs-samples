@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Project Path="ECommerce/API/API.csproj" />
+  <Project Path="ECommerce/Domain/Domain.csproj" />
+  <Project Path="ECommerce/Infrastructure/Infrastructure.csproj" />
+  <Project Path="ECommerce/Projector/Projector.csproj" />
+</Solution>
